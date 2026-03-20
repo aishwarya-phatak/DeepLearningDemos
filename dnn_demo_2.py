@@ -13,8 +13,7 @@ model.compile(loss='binary_crossentropy',
               optimizer='adam',
               metrics=['accuracy'])
 
-
 #we have checked the model for 200, 500, 700,1000,1500
 model.fit(input_data, output, epochs=1500)
-
 print(model.predict(input_data))
+
